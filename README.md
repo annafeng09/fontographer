@@ -123,3 +123,4 @@ Widths come from the metrics window, not the outline bounding box. Recheck sideb
 Fontographer is a registered trademark of FontLab Ltd. Windows is a trademark of Microsoft Corporation. This page is an independent reference for the Windows release; feature availability and dialog names may differ between versions.
 
 <!-- m:e129d0ad49 -->
+
